@@ -18,6 +18,7 @@ Retro PCs, game consoles, handhelds, microcontrollers. If it has a CPU and someo
 - [Consoles and handhelds](#consoles-and-handhelds)
 - [Microcontrollers](#microcontrollers)
 - [Phones](#phones)
+- [E-readers](#e-readers)
 - [Wearables](#wearables)
 - [FPGAs](#fpgas)
 - [Emulator only](#emulator-only)
@@ -73,6 +74,12 @@ Nintendo 64: the author reports running on real hardware, but the linked source 
 
 iPhone 5: plain ES5 JavaScript in the browser, no WebAssembly and no native app. A PC serves the page and the 18MB model once; inference then runs on the phone.
 
+## E-readers
+
+| Device                                                | Model                     | Reported speed               | Project                                                                                                                              |
+| ----------------------------------------------------- | ------------------------- | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| Kindle Paperwhite 3, Cortex-A9, 512MB RAM, jailbroken | SmolLM2 135M / 360M, Q4_0 | 1.71 / 0.73 tok/s generation | [Inkwell](https://github.com/pragyaangaur/Inkwell) · [benchmarks](https://github.com/pragyaangaur/Inkwell#things-learned-on-the-way) |
+
 ## Wearables
 
 | Device                                                       | Model                         | Reported speed | Project                                            |
@@ -115,7 +122,6 @@ Not a benchmark, just an extreme example from the list.
 We haven't found a documented on-device port for these yet. If one exists, or you build one, tell us (see Contributing below).
 
 - Game Boy / Game Boy Advance
-- Kindle (e-ink)
 - Graphing calculator (inference on the calculator itself)
 
 ## Foundations
