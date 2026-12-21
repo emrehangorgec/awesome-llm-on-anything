@@ -127,6 +127,7 @@ The model runs elsewhere, but the device is still delightfully wrong.
 
 - [doschgpt](https://github.com/yeokm1/doschgpt) - ChatGPT, Hugging Face and Ollama client for DOS, with Sound Blaster text to speech.
 - [Ti83_LLM_ESP32](https://github.com/MostlyFunctionalEngineering/Ti83_LLM_ESP32) - A TI-83 calculator talking to an online LLM through an ESP32.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ## Extremes
 
