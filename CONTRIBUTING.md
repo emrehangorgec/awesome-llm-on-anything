@@ -19,7 +19,7 @@ Thanks for adding to the list. One PR, one entry.
 
 ## How to add a row
 
-1. Pick the right section: *Retro computers*, *Consoles and handhelds*, or *Microcontrollers*. If none fits, propose a new section in the PR.
+1. Pick the right section: *Retro computers*, *Consoles and handhelds*, *Calculators*, *Microcontrollers*, *Phones*, *E-readers*, *Wearables* or *FPGAs*. If none fits, propose a new section in the PR.
 2. Add one row:
 
    ```
@@ -31,3 +31,9 @@ Thanks for adding to the list. One PR, one entry.
 ## Updating an existing row
 
 Replacing a `?` with a sourced speed is one of the most useful contributions. So is moving an *Emulator only* entry up after running it on real hardware: link the photo or video.
+
+## The speed page (maintainers)
+
+[The page](https://emrehangorgec.github.io/awesome-llm-on-anything/) shows machines that have a speed measured on real hardware. It is separate from the README, so a port PR does not need to touch it.
+
+To add or update a machine, edit `docs/devices.json`, pick its housing, screen and typeface from the steps in `docs/style.css` (two base colors; amber is only for what is live or clickable), then run `node scripts/build.mjs` (share pages, and a check that speeds match the README) and `node scripts/images.mjs` (link previews and the README animation; needs Playwright and ffmpeg).
