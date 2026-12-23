@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLM on Anything</title>
+<meta name="claude:search" content="An interactive wall of old and odd machines, from a Commodore 64 to a Game Boy Color, a Kindle and a calculator, all typing the same story at the speed reported for a language model on that machine. Type a story opening, press Write, open one machine to see how long it would take. Deep indigo page with lavender machines and an amber cursor typing on each screen.">
+<meta name="description" content="A wall of machines, each typing the same story at the speed someone reported for an LLM running on it. The Commodore 64 needs 8 minutes per token.">
+<meta property="og:title" content="LLM on Anything, at the speed of the machine">
+<meta property="og:description" content="Twenty machines type the same story at their reported LLM speed. The Commodore 64 needs 8 minutes per token.">
+<meta property="og:image" content="https://emrehangorgec.github.io/awesome-llm-on-anything/og/all.png">
+<meta property="og:url" content="https://emrehangorgec.github.io/awesome-llm-on-anything/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%231a1436'/><rect x='5' y='3' width='6' height='10' fill='%23ffb000'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>An LLM on a Commodore 64 writes one token every 8 minutes</h1>
+  <p>Every screen here types the same story at the speed reported for an LLM on that machine. Go on, wait for it.</p>
+  <form id="form">
+    <label for="prompt">Start the story</label>
+    <input id="prompt" maxlength="80" autocomplete="off" value="Once upon a time">
+    <button id="write" disabled>Loading 1 MB model</button>
+  </form>
+</header>
+
+<main id="wall"></main>
+
+<section id="detail" hidden>
+  <h2 id="d-name"></h2>
+  <p id="d-wait"></p>
+  <p id="d-about"></p>
+  <p class="actions">
+    <button id="share">Copy link</button>
+    <a id="d-source" href="#">See the port</a>
+    <a href="#all">All machines</a>
+  </p>
+</section>
+
+<footer>
+  <h2>What is real here</h2>
+  <p>The story is written in your browser by <a href="https://github.com/karpathy/llama2.c">stories260K</a>, the 260,000-parameter model that the Commodore 64, the Game Boy Color and several others here run. Machines with more memory run bigger, better models, named on their page. They would not write this text.</p>
+  <p>Each speed is what the port's author reported on real hardware. Nobody re-measured them, and models and tokenizers differ, so this is not a ranking. Where an author gives a range, you see the slow end. A token here is two or three letters, and time spent reading the prompt is left out.</p>
+  <p>Sources, and many more machines, are in <a href="https://github.com/emrehangorgec/awesome-llm-on-anything">Awesome LLM on Anything</a>. Got a model running on something odd? <a href="https://github.com/emrehangorgec/awesome-llm-on-anything/issues/new?template=new-port.yml">Paste a link</a>. Not affiliated with any of the makers named here.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
